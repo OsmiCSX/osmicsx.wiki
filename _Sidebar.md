@@ -1,4 +1,5 @@
 **How to Contribute**
+- [How to Contribute Code](https://github.com/OsmiCSX/osmicsx/wiki/How-to-Contribute-Code)
 - [Managing Pull Requests](https://github.com/OsmiCSX/osmicsx/wiki/Managing-Pull-Requests)
 
 **Tests**
