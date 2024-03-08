@@ -18,6 +18,7 @@ If you are eager to start contributing code right away, we have a list of [good 
 ```
 yarn add <local-path-osmicsx>
 ```
+*****Note: Don't forget to remove `node_modules` on osmicsx folder local if you're adding into react native project as dependency
 
 ## Testing your Changes
 Tests help us prevent regressions from being introduced to the codebase. We recommend running `yarn test` or the platform-specific scripts above to make sure you don't introduce any regressions as you work on your change.
