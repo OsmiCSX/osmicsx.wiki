@@ -1,17 +1,23 @@
 Thank you for your interest in contributing to OsmiCSX! From commenting on and triaging issues, to reviewing and sending PRs, all contributions are welcome. In this document, we'll cover the steps to contributing code to OsmiCSX.
 
-If you are eager to start contributing code right away, we have a list of [good first issues](https://github.com/OsmiCSX/osmicsx/labels/good%20first%20issue) that contain bugs which have a relatively limited scope. Issues labeled `[help wanted](https://github.com/OsmiCSX/osmicsx/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted+%3Aoctocat%3A%22+sort%3Aupdated-desc)` are good issues to submit a PR for.
+If you are eager to start contributing code right away, we have a list of [good first issues](https://github.com/OsmiCSX/osmicsx/labels/good%20first%20issue) that contain bugs which have a relatively limited scope. Issues labeled [help wanted](https://github.com/OsmiCSX/osmicsx/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted+%3Aoctocat%3A%22+sort%3Aupdated-desc) are good issues to submit a PR for.
 
 ## Prerequisites
 - You have [Node](https://nodejs.org/) installed at v8.3.0+ and [Yarn](https://yarnpkg.com/en/) at v1.2.0+.
 - You are familiar with [Git](https://help.github.com/articles/set-up-git/).
 
 ## Development Workflow
-After cloning React Native, open the directory and run yarn to install its dependencies.
+### Clone Project
+1. Clone this project by running `git clone -b development git@github.com:OsmiCSX/osmicsx.git`
+2. Install dependencies by running `yarn install`
+3. Build OsmiCSX by running `yarn build`
 
-Then, you can run several commands:
-- `yarn build` runs the compiler to build the package.
-- `yarn test` runs the JavaScript test suite.
+### Using on Local React Native Project
+1. Init React Native project
+2. Add osmicsx from local path, example:
+```
+yarn add <local-path-osmicsx>
+```
 
 ## Testing your Changes
 Tests help us prevent regressions from being introduced to the codebase. We recommend running `yarn test` or the platform-specific scripts above to make sure you don't introduce any regressions as you work on your change.
